@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casas de Hogwarts</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Benne&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>¡Bienvenido a Hogwarts!</h1>
+        <p>Descubre a qué casa pertenecerías y conoce sus características</p>
+    </header>
+
+    <main>
+        <section class="house-selector">
+            <h2>Selecciona una casa para conocerla:</h2>
+            <div class="house-buttons">
+                <button class="house-btn gryffindor" data-house="gryffindor">Gryffindor</button>
+                <button class="house-btn slytherin" data-house="slytherin">Slytherin</button>
+                <button class="house-btn ravenclaw" data-house="ravenclaw">Ravenclaw</button>
+                <button class="house-btn hufflepuff" data-house="hufflepuff">Hufflepuff</button>
+            </div>
+        </section>
+
+        <section class="house-section">
+            <div class="house-content">
+                <h2 id="house-name">Hogwarts</h2>
+                <div class="crest-container">
+                    <img id="house-crest" src="" alt="Escudo de la casa">
+                </div>
+                <div class="traits-container">
+                    <h3>Características de los alumnos:</h3>
+                    <ul id="house-traits">
+                        <li>Selecciona una casa para conocer sus características</li>
+                    </ul>
+                </div>
+                <p id="house-description">Cada casa de Hogwarts representa valores y características únicas que definen a sus miembros.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>El sombrero seleccionador te espera &copy; 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

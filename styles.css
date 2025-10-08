@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Benne', serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    transition: all 0.5s ease;
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.6) 100%);
+    color: #f0f0f0;
+    text-align: center;
+    padding: 3rem 1rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    border-bottom: 3px solid #d4af37;
+}
+
+header h1 {
+    margin-bottom: 0.8rem;
+    font-size: 3.2rem;
+    font-weight: 400;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 1.4rem;
+    opacity: 0.9;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+}
+
+main {
+    max-width: 1200px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+}
+
+.house-selector {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2.5rem;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.house-selector h2 {
+    margin-bottom: 2rem;
+    color: #f0f0f0;
+    font-weight: 400;
+    font-size: 1.8rem;
+    letter-spacing: 0.5px;
+}
+
+.house-buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.2rem;
+}
+
+.house-btn {
+    padding: 1.2rem 1.8rem;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.3rem;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    font-family: 'Benne', serif;
+    letter-spacing: 0.5px;
+}
+
+.house-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+.gryffindor {
+    background: linear-gradient(135deg, #740001 0%, #ae0001 50%, #eeba30 100%);
+}
+
+.slytherin {
+    background: linear-gradient(135deg, #1a472a 0%, #2a623d 50%, #5d5d5d 100%);
+}
+
+.ravenclaw {
+    background: linear-gradient(135deg, #0e1a40 0%, #222f5b 50%, #946b2d 100%);
+}
+
+.hufflepuff {
+    background: linear-gradient(135deg, #ecb939 0%, #f0c75e 50%, #726255 100%);
+    color: #333 !important;
+    text-shadow: none !important;
+}
+
+.house-section {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    padding: 2.5rem;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: all 0.5s ease;
+}
+
+.house-content {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.5s ease;
+}
+
+.house-content.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#house-name {
+    font-size: 3rem;
+    margin-bottom: 1.8rem;
+    color: #333;
+    transition: color 0.5s ease;
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.crest-container {
+    margin: 2.5rem 0;
+    display: flex;
+    justify-content: center;
+}
+
+#house-crest {
+    max-width: 100%;
+    max-height: 280px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.5s ease;
+    opacity: 0;
+    border: 3px solid #d4af37;
+}
+
+#house-crest.loaded {
+    opacity: 1;
+}
+
+.traits-container {
+    margin: 2.5rem 0;
+    text-align: left;
+}
+
+.traits-container h3 {
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+    text-align: center;
+    border-bottom: 2px solid #d4af37;
+    padding-bottom: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+#house-traits {
+    list-style: none;
+    padding: 0;
+}
+
+#house-traits li {
+    background: rgba(212, 175, 55, 0.1);
+    margin: 0.8rem 0;
+    padding: 1rem 1.2rem;
+    border-radius: 8px;
+    border-left: 4px solid #d4af37;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    font-weight: 300;
+    letter-spacing: 0.3px;
+}
+
+#house-traits li:hover {
+    background: rgba(212, 175, 55, 0.2);
+    transform: translateX(5px);
+}
+
+#house-description {
+    font-size: 1.3rem;
+    line-height: 1.8;
+    color: #555;
+    transition: color 0.5s ease;
+    font-style: italic;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1.2rem;
+    background: rgba(212, 175, 55, 0.1);
+    border-radius: 12px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    font-weight: 300;
+    letter-spacing: 0.3px;
+}
+
+/* Fondos específicos para cada casa */
+body.gryffindor-bg {
+    background: linear-gradient(135deg, #740001 0%, #ae0001 50%, #1a1a2e 100%);
+}
+
+body.slytherin-bg {
+    background: linear-gradient(135deg, #1a472a 0%, #2a623d 50%, #1a1a2e 100%);
+}
+
+body.ravenclaw-bg {
+    background: linear-gradient(135deg, #0e1a40 0%, #222f5b 50%, #1a1a2e 100%);
+}
+
+body.hufflepuff-bg {
+    background: linear-gradient(135deg, #ecb939 0%, #f0c75e 50%, #1a1a2e 100%);
+}
+
+footer {
+    text-align: center;
+    padding: 1.8rem;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #f0f0f0;
+    margin-top: 2.5rem;
+    font-size: 1rem;
+    border-top: 3px solid #d4af37;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .house-buttons {
+        grid-template-columns: 1fr;
+    }
+    
+    header h1 {
+        font-size: 2.2rem;
+    }
+    
+    header p {
+        font-size: 1.2rem;
+    }
+    
+    #house-name {
+        font-size: 2.2rem;
+    }
+    
+    #house-description {
+        font-size: 1.1rem;
+        padding: 1rem;
+    }
+    
+    #house-traits li {
+        font-size: 1.1rem;
+        padding: 0.8rem 1rem;
+    }
+    
+    .house-btn {
+        font-size: 1.2rem;
+        padding: 1rem 1.5rem;
+    }
+    
+    .house-selector h2 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 2rem 1rem;
+    }
+    
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    header p {
+        font-size: 1rem;
+    }
+    
+    main {
+        padding: 0 1rem;
+    }
+    
+    .house-selector, .house-section {
+        padding: 1.5rem;
+    }
+}
