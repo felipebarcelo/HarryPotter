@@ -4,49 +4,93 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Casas de Hogwarts</title>
+    <link rel="icon" type="image/png" href="pelicula.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Benne&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>¡Bienvenido a Hogwarts!</h1>
-        <p>Descubre a qué casa pertenecerías y conoce sus características</p>
-    </header>
-
-    <main>
-        <section class="house-selector">
-            <h2>Selecciona una casa para conocerla:</h2>
-            <div class="house-buttons">
-                <button class="house-btn gryffindor" data-house="gryffindor">Gryffindor</button>
-                <button class="house-btn slytherin" data-house="slytherin">Slytherin</button>
-                <button class="house-btn ravenclaw" data-house="ravenclaw">Ravenclaw</button>
-                <button class="house-btn hufflepuff" data-house="hufflepuff">Hufflepuff</button>
-            </div>
-        </section>
-
-        <section class="house-section">
-            <div class="house-content">
-                <h2 id="house-name">Hogwarts</h2>
-                <div class="crest-container">
-                    <img id="house-crest" src="" alt="Escudo de la casa">
+    <!-- Página de Inicio -->
+    <div id="inicio-page" class="page active">
+        <div class="welcome-container">
+            <div class="hat-container">
+                <img src="sombrero.jpeg" alt="Sombrero Seleccionador" class="sorting-hat">
+                <div class="hat-dialogue">
+                    <p>¿Estás listo para descubrir a qué casa de Hogwarts perteneces?</p>
                 </div>
-                <div class="traits-container">
-                    <h3>Características de los alumnos:</h3>
-                    <ul id="house-traits">
-                        <li>Selecciona una casa para conocer sus características</li>
-                    </ul>
-                </div>
-                <p id="house-description">Cada casa de Hogwarts representa valores y características únicas que definen a sus miembros.</p>
             </div>
-        </section>
-    </main>
+            <div class="welcome-buttons">
+                <button id="btn-descubrir" class="magic-btn">¡Sí, quiero saberlo!</button>
+                <button id="btn-explorar" class="magic-btn secondary">Primero quiero explorar las casas</button>
+            </div>
+            <div class="music-controls">
+                <button id="btn-music" class="music-btn">🎵 Reproducir Hedwig's Theme</button>
+                <audio id="hedwig-theme" src="audio/musica.mp3" preload="auto"></audio>
+            </div>
+        </div>
+    </div>
 
-    <footer>
-        <p>El sombrero seleccionador te espera &copy; 2025</p>
-    </footer>
+    <!-- Página Principal de Casas -->
+    <div id="main-page" class="page">
+        <header>
+            <h1>¡Bienvenido a Hogwarts!</h1>
+            <p>Descubre a qué casa pertenecerías y conoce sus características</p>
+            <button id="btn-volver" class="back-btn">← Volver al inicio</button>
+        </header>
+
+        <main>
+            <section class="house-selector">
+                <h2>Selecciona una casa para conocerla:</h2>
+                <div class="house-buttons">
+                    <button class="house-btn gryffindor" data-house="gryffindor">Gryffindor</button>
+                    <button class="house-btn slytherin" data-house="slytherin">Slytherin</button>
+                    <button class="house-btn ravenclaw" data-house="ravenclaw">Ravenclaw</button>
+                    <button class="house-btn hufflepuff" data-house="hufflepuff">Hufflepuff</button>
+                </div>
+            </section>
+
+            <section class="house-section">
+                <div class="house-content">
+                    <h2 id="house-name">Hogwarts</h2>
+                    <div class="crest-container">
+                        <img id="house-crest" src="" alt="Escudo de la casa">
+                    </div>
+                    <div class="traits-container">
+                        <h3>Características de los alumnos:</h3>
+                        <ul id="house-traits">
+                            <li>Selecciona una casa para conocer sus características</li>
+                        </ul>
+                    </div>
+                    <p id="house-description">Cada casa de Hogwarts representa valores y características únicas que definen a sus miembros.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>El sombrero seleccionador te espera &copy; 2025</p>
+        </footer>
+    </div>
 
     <script src="script.js"></script>
+    
+    <!-- Script para depuración -->
+    <script>
+        // Función para verificar que el HTML se cargó correctamente
+        console.log('HTML cargado correctamente');
+        console.log('Elementos encontrados:', {
+            inicioPage: !!document.getElementById('inicio-page'),
+            mainPage: !!document.getElementById('main-page'),
+            btnDescubrir: !!document.getElementById('btn-descubrir'),
+            btnExplorar: !!document.getElementById('btn-explorar'),
+            btnVolver: !!document.getElementById('btn-volver'),
+            btnMusic: !!document.getElementById('btn-music'),
+            hedwigTheme: !!document.getElementById('hedwig-theme'),
+            houseName: !!document.getElementById('house-name'),
+            houseCrest: !!document.getElementById('house-crest'),
+            houseTraits: !!document.getElementById('house-traits'),
+            houseDescription: !!document.getElementById('house-description')
+        });
+    </script>
 </body>
 </html>
